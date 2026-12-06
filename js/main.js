@@ -154,7 +154,7 @@
   $("#projects").addEventListener("click", (e) => { const b = e.target.closest(".proj"); if (b) openProject(+b.dataset.i); });
   $("#closeBtn").addEventListener("click", closeModal);
   modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
-  modal.addEventListener("close", () => { frame.innerHTML = ""; });
+  modal.addEventListener("close", () => { if (!modal.open) frame.innerHTML = ""; });
 
   /* ---------- language ---------- */
   $("#langBtn").addEventListener("click", () => applyLang(lang === "ar" ? "en" : "ar"));
