@@ -131,7 +131,8 @@ window.SITE = {
         ar: "تصميم وتطوير لعبة على Unity: الأنظمة والتوثيق، حلقات اللعب حسب احتياج العميل، وربط الواجهات.",
         en: "Designed and built in Unity: systems and documentation, core loops shaped around the client's needs, and UI integration."
       },
-      media: [{ type: "behance", id: "233333949" }]
+      preview: "assets/projects/jumpninja/preview.mp4",
+      media: [{ type: "video", src: "assets/projects/jumpninja/gameplay.mp4", poster: "assets/projects/jumpninja/poster.webp" }, { type: "behance", id: "233333949" }]
     },
     {
       cat: "game", year: "2024", tags: ["Figma", "UI/UX", "Mobile"],
