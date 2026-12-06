@@ -126,7 +126,8 @@ html[lang=ar] .console .press{font-family:Lalezar,sans-serif;font-size:26px}
 .about-grid{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
 @media(max-width:800px){.about-grid{grid-template-columns:1fr}}
 .player{padding:28px;text-align:center;transform:rotate(-2deg)}
-.avatar{width:120px;margin:0 auto 12px}
+.avatar{width:168px;aspect-ratio:1;margin:0 auto 14px;border:var(--bw) solid var(--ink);border-radius:24px;overflow:hidden;background:var(--blue);box-shadow:6px 6px 0 var(--blue)}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
 .player h3{font-size:30px;margin:0 0 16px}
 .stats{margin:0;display:grid;gap:10px;text-align:start}
 .stats div{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;background:var(--paper);border:2px solid var(--ink);border-radius:12px}
