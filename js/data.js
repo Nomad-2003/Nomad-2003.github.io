@@ -47,6 +47,7 @@ window.SITE = {
         { type: "image", src: "assets/projects/clockmaker/env-2.webp" },
         { type: "image", src: "assets/projects/clockmaker/env-3.webp" },
         { type: "image", src: "assets/projects/clockmaker/env-4.webp" },
+        { type: "image", src: "assets/projects/clockmaker/env-collage.webp" },
         { type: "image", src: "assets/projects/clockmaker/watch-2.webp" },
         { type: "behance", id: "230058479" },
         { type: "behance", id: "233334217" }
@@ -212,6 +213,20 @@ window.SITE = {
         en: "A series of offer posts for a supermarket, built on one consistent look for social media."
       },
       media: ["01", "07", "13", "02", "08", "10", "03", "15"].map((n) => ({ type: "image", src: "assets/projects/ramadan/item-" + n + ".webp" }))
+    },
+    {
+      cat: "graphic", year: "", tags: ["Photoshop", "Advertising"],
+      cover: "assets/projects/chatcola/poster.webp",
+      title: { ar: "Chat Cola — بوستر إعلاني", en: "Chat Cola — Ad Poster" },
+      desc: { ar: "بوستر إعلاني عربي للمشروب، مبني على رندر العلبة الثلاثي الأبعاد.", en: "An Arabic ad poster for the drink, built on the 3D can render." },
+      media: [{ type: "image", src: "assets/projects/chatcola/poster.webp" }, { type: "behance", id: "230362185" }]
+    },
+    {
+      cat: "graphic", year: "2026", tags: ["Typography", "Print"],
+      cover: "assets/projects/wedding/card-1.webp",
+      title: { ar: "كرت دعوة عرس", en: "Wedding Invitation Card" },
+      desc: { ar: "تصميم كرت دعوة بخط عربي وزخارف ورد، بوجهين. (التفاصيل الشخصية مخفية.)", en: "A two-sided invitation with Arabic calligraphy and floral ornament. (Personal details blurred.)" },
+      media: [{ type: "image", src: "assets/projects/wedding/card-1.webp" }, { type: "image", src: "assets/projects/wedding/card-2.webp" }]
     },
     {
       cat: "anim", year: "", tags: ["Blender", "Lighting"],
