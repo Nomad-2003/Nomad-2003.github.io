@@ -64,7 +64,7 @@
     $("#ach").innerHTML = S.achievements.map((a) => `
       <div class="card badge rv${a.locked ? " locked" : ""}">
         <span class="ic"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true">${icons[a.icon] || icons.pad}</svg></span>
-        <div><h3 class="display">${esc(L(a.title))}</h3><p>${esc(L(a.desc))}</p></div>
+        <div><h3 class="display">${esc(L(a.title))}</h3><p>${esc(L(a.desc))}</p>${a.link ? `<a class="ach-link" href="${esc(a.link.href)}" target="_blank" rel="noopener">${esc(L(a.link))} ↗</a>` : ""}</div>
       </div>`).join("");
   }
 

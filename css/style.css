@@ -142,6 +142,8 @@ html[lang=ar] .console .press{font-family:Lalezar,sans-serif;font-size:26px}
 .badge:nth-child(3n+2) .ic{background:var(--pink)}.badge:nth-child(3n) .ic{background:var(--green)}
 .badge h3{font-size:22px;margin:2px 0 6px}
 .badge p{margin:0;font-size:15px}
+.ach-link{display:inline-block;margin-top:10px;font-weight:900;font-size:14px;padding:6px 12px;border:2px solid var(--ink);border-radius:10px;background:var(--yellow);text-decoration:none;box-shadow:3px 3px 0 var(--ink)}
+.ach-link:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
 .badge.locked{background:transparent;border-style:dashed;box-shadow:none;opacity:.6}
 .badge.locked .ic{background:var(--paper)}
 
