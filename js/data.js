@@ -47,7 +47,9 @@ window.SITE = {
         { type: "image", src: "assets/projects/clockmaker/env-2.webp" },
         { type: "image", src: "assets/projects/clockmaker/env-3.webp" },
         { type: "image", src: "assets/projects/clockmaker/env-4.webp" },
-        { type: "image", src: "assets/projects/clockmaker/watch-2.webp" }
+        { type: "image", src: "assets/projects/clockmaker/watch-2.webp" },
+        { type: "behance", id: "230058479" },
+        { type: "behance", id: "233334217" }
       ]
     },
     {
@@ -56,8 +58,8 @@ window.SITE = {
       preview: "assets/projects/characters/face-anim.mp4",
       title: { ar: "تصميم شخصيات وريغ", en: "Character Design & Rigging" },
       desc: {
-        ar: "شخصيات «صانع الساعات»: سكلبت، تكستشر، ريغ للوجه والجسم مع كنترولات للتعابير، واختبارات أنيميشن.",
-        en: "The Clockmaker cast: sculpting, texturing, full face and body rigs with expression controls, and animation tests."
+        ar: "شخصيات «صانع الساعات»، ومنهم «رايا» بنت صانع الساعات: سكلبت، تكستشر، ريغ للوجه والجسم مع كنترولات للتعابير، واختبارات أنيميشن.",
+        en: "The Clockmaker cast, including Raya, the clockmaker's daughter: sculpting, texturing, full face and body rigs with expression controls, and animation tests."
       },
       media: [
         { type: "video", src: "assets/projects/characters/face-anim.mp4", poster: "assets/projects/characters/poster.webp" },
@@ -69,7 +71,8 @@ window.SITE = {
         { type: "image", src: "assets/projects/characters/customer-front.webp" },
         { type: "image", src: "assets/projects/characters/customer-side.webp" },
         { type: "image", src: "assets/projects/characters/sculpt-head.webp" },
-        { type: "image", src: "assets/projects/characters/sculpt-beard.webp" }
+        { type: "image", src: "assets/projects/characters/sculpt-beard.webp" },
+        { type: "behance", id: "230063681" }
       ]
     },
     {
@@ -88,30 +91,55 @@ window.SITE = {
         { type: "image", src: "assets/projects/soulflow/shot-06.webp" },
         { type: "image", src: "assets/projects/soulflow/shot-08.webp" },
         { type: "image", src: "assets/projects/soulflow/still-1.webp" },
-        { type: "image", src: "assets/projects/soulflow/bottle-1.webp" }
+        { type: "image", src: "assets/projects/soulflow/bottle-1.webp" },
+        { type: "behance", id: "232237823" }
       ]
     },
     {
-      cat: "motion", year: "", tags: ["Motion Graphics", "Editing"],
-      cover: "",
-      title: { ar: "معمارية الكلمات — Words Have Weight", en: "Words Have Weight — معمارية الكلمات" },
+      cat: "motion", year: "", tags: ["Blender", "Product Viz", "Editing"],
+      cover: "assets/projects/mmb/clipper-04.webp",
+      preview: "assets/projects/mmb/preview.mp4",
+      title: { ar: "MMB — منتجات صالون 3D", en: "MMB — 3D Salon Products" },
       desc: {
-        ar: "فيديو بنسختين، عربي وإنجليزي.",
-        en: "A video in two versions, Arabic and English."
+        ar: "فيديو إعلاني عمودي لكرسي حلاقة، ورندرات لماكينة حلاقة بإضاءة وخلفيات مختلفة — مودلنغ، خامات، إضاءة ومونتاج.",
+        en: "A vertical promo for a barber chair and renders of a hair clipper in several lighting setups — modeling, materials, lighting and edit."
       },
       media: [
-        { type: "youtube", id: "nCQ_5Ip5TO4" },
-        { type: "youtube", id: "-e3nkV4uq-M" }
+        { type: "video", src: "assets/projects/mmb/chair.mp4", poster: "assets/projects/mmb/chair-poster.webp" },
+        { type: "image", src: "assets/projects/mmb/clipper-04.webp" },
+        { type: "image", src: "assets/projects/mmb/clipper-01.webp" },
+        { type: "image", src: "assets/projects/mmb/clipper-02.webp" },
+        { type: "image", src: "assets/projects/mmb/clipper-03.webp" }
       ]
+    },
+    {
+      cat: "motion", year: "", tags: ["Blender", "Product Viz"],
+      cover: "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/cec413230362185.Y3JvcCwxOTAwLDE0ODYsOTY5LDEwMTY.jpg",
+      title: { ar: "Chat Cola — إعلان منتج 3D", en: "Chat Cola — 3D Product Shot" },
+      desc: {
+        ar: "علبة مشروب غازي بقطرات تكاثف ومكعبات ثلج — مودلنغ وخامات وإضاءة ورندر.",
+        en: "A soda can with condensation and ice cubes — modeling, materials, lighting and render."
+      },
+      media: [{ type: "behance", id: "230362185" }]
+    },
+    {
+      cat: "game", year: "2025", tags: ["Unity", "Game Design"],
+      cover: "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/eb3461233333949.Y3JvcCw0MDQsMzE2LDc3MCw0ODg.png",
+      title: { ar: "Jumping Ninja — لعبة موبايل", en: "Jumping Ninja — Mobile Game" },
+      desc: {
+        ar: "تصميم وتطوير لعبة على Unity: الأنظمة والتوثيق، حلقات اللعب حسب احتياج العميل، وربط الواجهات.",
+        en: "Designed and built in Unity: systems and documentation, core loops shaped around the client's needs, and UI integration."
+      },
+      media: [{ type: "behance", id: "233333949" }]
     },
     {
       cat: "game", year: "2024", tags: ["Figma", "UI/UX", "Mobile"],
       cover: "assets/projects/townbuilder/cover.webp",
       preview: "assets/projects/townbuilder/prototype.mp4",
-      title: { ar: "Town Builder — واجهات لعبة موبايل", en: "Town Builder — Mobile Game UI" },
+      title: { ar: "Town Builder — لعبة موبايل", en: "Town Builder — Mobile Game" },
       desc: {
-        ar: "تصميم واجهات لعبة موبايل وبروتوتايب تفاعلي: الشاشة الرئيسية، المتجر، اختيار المراحل، وشاشة اللعب.",
-        en: "Mobile game UI and an interactive prototype: home, store, level select and in-game screens."
+        ar: "لعبة موبايل عملتها كاملة: الفكرة، الرسومات، الواجهات، وبروتوتايب تفاعلي للشاشة الرئيسية والمتجر واختيار المراحل وشاشة اللعب.",
+        en: "A mobile game I made end to end: concept, art, UI, and an interactive prototype of the home, store, level select and in-game screens."
       },
       media: [
         { type: "video", src: "assets/projects/townbuilder/prototype.mp4", poster: "assets/projects/townbuilder/cover.webp" },
@@ -124,10 +152,10 @@ window.SITE = {
     {
       cat: "game", year: "", tags: ["Game Design", "UI", "Illustrator"],
       cover: "assets/projects/bellamy/mockup.webp",
-      title: { ar: "Bellamy — هوية لعبة فضاء", en: "Bellamy — Space Game Identity" },
+      title: { ar: "Bellamy — لعبة فضاء", en: "Bellamy — Space Game" },
       desc: {
-        ar: "لعبة موبايل عن رائد فضاء صغير: شاشات اللعبة (القصة، المكافآت، الأنظمة، التواصل) وتصميم العلبة والمنتجات.",
-        en: "Mobile game about a little astronaut: in-game screens (story, rewards, systems, contact) plus packaging and merch."
+        ar: "لعبة موبايل عن رائد فضاء صغير عملتها كاملة: الفكرة والشخصية، شاشات اللعبة (القصة، المكافآت، الأنظمة، التواصل)، وتصميم العلبة والمنتجات.",
+        en: "A mobile game about a little astronaut, made end to end: concept and character, in-game screens (story, rewards, systems, contact), plus packaging and merch."
       },
       media: [
         { type: "image", src: "assets/projects/bellamy/mockup.webp" },
@@ -138,6 +166,28 @@ window.SITE = {
         { type: "image", src: "assets/projects/bellamy/screen-5.webp" },
         { type: "image", src: "assets/projects/bellamy/screen-2.webp" }
       ]
+    },
+    {
+      cat: "motion", year: "", tags: ["Typography", "After Effects"],
+      cover: "",
+      title: { ar: "معمارية الكلمات", en: "The Architecture of Words" },
+      desc: { ar: "موشن تايبوغرافي بالعربي.", en: "Arabic typography motion piece." },
+      media: [{ type: "youtube", id: "nCQ_5Ip5TO4" }]
+    },
+    {
+      cat: "motion", year: "", tags: ["Typography", "After Effects"],
+      cover: "",
+      title: { ar: "Words Have Weight", en: "Words Have Weight" },
+      desc: { ar: "موشن تايبوغرافي بالإنجليزي.", en: "English typography motion piece." },
+      media: [{ type: "youtube", id: "-e3nkV4uq-M" }]
+    },
+    {
+      cat: "motion", year: "2024", tags: ["Typography", "After Effects"],
+      cover: "assets/projects/yearreview/poster.webp",
+      preview: "assets/projects/yearreview/video.mp4",
+      title: { ar: "حصاد السنة — موشن تايبوغرافي", en: "Year in Review — Typography Motion" },
+      desc: { ar: "فيديو أرقام وإنجازات لمنصة تمويل، بالعربي والإنجليزي مع بعض.", en: "A bilingual Arabic–English numbers-and-milestones video for a financing platform." },
+      media: [{ type: "video", src: "assets/projects/yearreview/video.mp4", poster: "assets/projects/yearreview/poster.webp" }]
     },
     {
       cat: "anim", year: "", tags: ["Body Mechanics", "Blender"],
