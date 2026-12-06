@@ -192,6 +192,14 @@ window.SITE = {
       media: [{ type: "video", src: "assets/projects/yearreview/video.mp4", poster: "assets/projects/yearreview/poster.webp" }]
     },
     {
+      cat: "motion", year: "", tags: ["2D Motion", "Typography"],
+      cover: "assets/projects/pulse/poster.webp",
+      preview: "assets/projects/pulse/video.mp4",
+      title: { ar: "نبض — موشن جرافيك 2D", en: "Pulse — 2D Motion Graphics" },
+      desc: { ar: "موشن جرافيك ثنائي الأبعاد بخط عربي على إيقاع الموسيقى: اسمع، نبض، صوتك، الموسيقى تتحرك.", en: "A 2D Arabic kinetic-type piece cut to music: listen, pulse, your voice, the music moves." },
+      media: [{ type: "video", src: "assets/projects/pulse/video.mp4", poster: "assets/projects/pulse/poster.webp" }]
+    },
+    {
       cat: "anim", year: "", tags: ["Body Mechanics", "Blender"],
       cover: "assets/projects/gymnastics/Handstand.webp",
       preview: "assets/projects/gymnastics/moves.mp4",
@@ -284,7 +292,7 @@ window.SITE = {
       press: "اضغط للبدء",
       workTitle: "اختار مرحلة",
       workLead: "اضغط على أي مشروع عشان تشوفه.",
-      all: "الكل", viewBehance: "شوف المشروع على بيهانس", soonImg: "الصور رح تنضاف قريبًا.", media: "عرض",
+      all: "الكل", more: "عرض المزيد", less: "عرض أقل", viewBehance: "شوف المشروع على بيهانس", soonImg: "الصور رح تنضاف قريبًا.", media: "عرض",
       sampleNote: "",
       level: "المرحلة",
       play: "تشغيل",
@@ -318,7 +326,7 @@ window.SITE = {
       press: "PRESS START",
       workTitle: "Select a level",
       workLead: "Pick any project to open it.",
-      all: "All", viewBehance: "View on Behance", soonImg: "Images coming soon.", media: "View",
+      all: "All", more: "Show more", less: "Show less", viewBehance: "View on Behance", soonImg: "Images coming soon.", media: "View",
       sampleNote: "",
       level: "Level",
       play: "Play",

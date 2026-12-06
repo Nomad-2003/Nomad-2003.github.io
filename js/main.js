@@ -31,10 +31,17 @@
     $("#filters").innerHTML = ["all", ...cats].map((c) =>
       `<button type="button" class="chip${c === filter ? " on" : ""}" data-c="${esc(c)}" aria-pressed="${c === filter}">${esc(c === "all" ? t("all") : L(S.categories[c]))}</button>`).join("");
   }
+  const PAGE = 6;
+  let expanded = false;
   function renderProjects() {
     renderFilters();
-    $("#projects").innerHTML = S.projects.map((p, i) => {
-      if (filter !== "all" && p.cat !== filter) return "";
+    const list = S.projects.map((p, i) => [p, i]).filter(([p]) => filter === "all" || p.cat === filter);
+    const shown = expanded ? list : list.slice(0, PAGE);
+    const mb = $("#moreBtn");
+    mb.hidden = list.length <= PAGE;
+    mb.textContent = expanded ? t("less") : `${t("more")} (+${list.length - PAGE})`;
+    mb.setAttribute("aria-expanded", String(expanded));
+    $("#projects").innerHTML = shown.map(([p, i]) => {
       const cv = coverOf(p);
       const isVid = !!(p.media || []).find((m) => m.type === "youtube" || m.type === "video");
       const pv = p.preview ? `<video class="pv" muted loop playsinline preload="none" data-src="${esc(p.preview)}"></video>` : "";
@@ -58,7 +65,11 @@
     const c = e.target.closest(".proj"); if (!c || c.contains(e.relatedTarget)) return;
     const v = c.querySelector(".pv"); if (v) { v.pause(); v.classList.remove("on"); }
   });
-  $("#filters").addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (!b) return; filter = b.dataset.c; renderProjects(); observe(); });
+  $("#filters").addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (!b) return; filter = b.dataset.c; expanded = false; renderProjects(); observe(); });
+  $("#moreBtn").addEventListener("click", () => {
+    expanded = !expanded; renderProjects(); observe();
+    if (!expanded) $("#work").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
 
   function renderAch() {
     $("#ach").innerHTML = S.achievements.map((a) => `
